@@ -1,3 +1,60 @@
 # jacobdelcroix.github.io
 
-Site généré depuis le dépôt privé jacobdelcroix-apps (`php artisan site:export`). Ne pas modifier à la main.
+Mon site : qui je suis, mon parcours, mes liens, et une page par app avec tout ce que les stores
+demandent (support, confidentialité, conditions d'utilisation).
+
+Du HTML et du CSS, rien à compiler. Tailwind, les polices et le reste viennent de CDN.
+On modifie un fichier, on pousse sur `main`, GitHub Pages publie.
+
+## Où changer quoi
+
+| Quoi | Où |
+|---|---|
+| Liens LinkedIn, GitHub, Malt, CV | `assets/site.js`, objet `SITE.links` (vide = caché) |
+| Menu, pied de page, liste des apps | `assets/site.js` |
+| Couleurs et polices (thème Tailwind) | `assets/site.js`, bloc `@theme` |
+| Mise en forme des pages de texte | `assets/site.css` (classe `.doc`) |
+| Une page | son `index.html` dans le dossier qui porte son URL |
+| Images | `images/apps/{app}/` |
+
+Chaque page déclare sa langue (`<html lang>`) et sa traduction (`<body data-alt="…">`) :
+le bouton de langue du menu s'en sert.
+
+## Pages
+
+| Page | Français | Anglais |
+|---|---|---|
+| Accueil | `/` | `/en/` |
+| Coach Basket | `/coach-basket/` | — (les pages légales sont sur coach-basket.com) |
+| Hooparo | `/hooparo/` | `/en/hooparo/` |
+| Hooparo support | `/hooparo/support/` | `/en/hooparo/support/` |
+| Hooparo confidentialité | `/hooparo/confidentialite/` | `/en/hooparo/privacy/` |
+| Hooparo conditions | `/hooparo/conditions/` | `/en/hooparo/terms/` |
+| Atout Tarot | `/atout-tarot/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-tarot/` (+ `support/`, `privacy/`, `terms/`) |
+| Mentions légales | `/mentions-legales/` | `/en/legal-notice/` |
+
+## À ne pas casser
+
+Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
+
+- `/app-ads.txt` : lu par AdMob, doit rester à la racine du domaine.
+- `/atout-tarot/confidentialite`, `/en/atout-tarot/privacy`, `/atout-tarot/support`,
+  `/atout-tarot/conditions` (et leurs versions anglaises).
+- `/hooparo-site/`, `/hooparo-site/support.html`, `/hooparo-site/privacy.html` : anciennes adresses
+  de Hooparo, elles redirigent vers `/hooparo/…` (`#en` mène à la version anglaise).
+- `/apps.json` et `/apps/{app}.json` : la liste « Nos autres apps » lue par les apps.
+
+## Ajouter une app
+
+1. Copier le dossier `hooparo/` (et `en/hooparo/`) sous le nom de l'app, adapter les textes.
+2. Mettre l'icône (512 px) et les captures dans `images/apps/{app}/`.
+3. Ajouter l'app dans `SITE.apps` (`assets/site.js`), sur l'accueil (`index.html`, `en/index.html`)
+   et dans `sitemap.xml`.
+
+## En local
+
+```bash
+python3 -m http.server 8000
+```
+
+puis <http://localhost:8000>.

@@ -1,0 +1,30 @@
+/* Plain CSS for what Tailwind utilities don't cover: long text pages (privacy, support, terms). */
+
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; }
+
+/* Hide the chrome until the custom elements render, so the page doesn't jump. */
+site-header:not(:defined), site-footer:not(:defined) { display: block; min-height: 61px; }
+
+.doc { color: #2b2f3a; line-height: 1.75; font-size: 1.0625rem; }
+.doc h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; color: #10131c; margin: 2.5rem 0 .75rem; letter-spacing: -.01em; }
+.doc h3 { font-weight: 600; font-size: 1.125rem; color: #10131c; margin: 1.75rem 0 .5rem; }
+.doc p, .doc ul, .doc ol { margin: 0 0 1rem; }
+.doc ul { list-style: disc; padding-left: 1.4rem; }
+.doc ol { list-style: decimal; padding-left: 1.4rem; }
+.doc li { margin: .3rem 0; }
+.doc a { color: #c94f06; text-decoration: underline; text-underline-offset: 3px; }
+.doc a:hover { color: #10131c; }
+.doc strong { color: #10131c; }
+.doc table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .95rem; }
+.doc th, .doc td { border-bottom: 1px solid #e7e1d7; padding: .5rem .5rem .5rem 0; text-align: left; vertical-align: top; }
+.doc .updated, .doc > p:first-child { color: #5b6070; font-size: .95rem; }
+.doc .highlight { background: #fff1e6; border-left: 4px solid #ff7019; border-radius: .5rem; padding: 1rem 1.25rem; color: #10131c; }
+.doc a.button { display: inline-block; background: #10131c; color: #faf7f2; text-decoration: none; border-radius: 999px; padding: .65rem 1.25rem; font-weight: 600; }
+.doc a.button:hover { background: #ff7019; color: #10131c; }
+
+/* Gentle entrance for hero blocks. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 80ms); }
+  @keyframes rise { from { transform: translateY(14px); } to { transform: none; } }
+}
