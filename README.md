@@ -31,6 +31,7 @@ le bouton de langue du menu s'en sert.
 | Hooparo confidentialité | `/hooparo/confidentialite/` | `/en/hooparo/privacy/` |
 | Hooparo conditions | `/hooparo/conditions/` | `/en/hooparo/terms/` |
 | Atout Tarot | `/atout-tarot/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-tarot/` (+ `support/`, `privacy/`, `terms/`) |
+| Belote Royale | `/belote-royale/` (+ `support/`, `confidentialite/`, `conditions/`, `supprimer-mon-compte/`) | `/en/belote-royale/` (+ `support/`, `privacy/`, `terms/`, `delete-account/`) |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` |
 
 ## À ne pas casser
@@ -40,6 +41,8 @@ Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
 - `/app-ads.txt` : lu par AdMob, doit rester à la racine du domaine.
 - `/atout-tarot/confidentialite`, `/en/atout-tarot/privacy`, `/atout-tarot/support`,
   `/atout-tarot/conditions` (et leurs versions anglaises).
+- `/belote-royale/confidentialite/`, `/belote-royale/support/`, `/belote-royale/supprimer-mon-compte/`
+  (et leurs versions anglaises) : à déclarer dans les stores et AdMob.
 - `/hooparo-site/`, `/hooparo-site/support.html`, `/hooparo-site/privacy.html` : anciennes adresses
   de Hooparo, elles redirigent vers `/hooparo/…` (`#en` mène à la version anglaise).
 - `/apps.json` et `/apps/{app}.json` : la liste « Nos autres apps » lue par les apps.

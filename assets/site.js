@@ -24,6 +24,7 @@ window.SITE = {
     { slug: 'coach-basket', name: 'Coach Basket', en: false },
     { slug: 'hooparo', name: 'Hooparo', en: true },
     { slug: 'atout-tarot', name: 'Atout Tarot', en: true },
+    { slug: 'belote-royale', name: 'Belote Royale', en: true },
   ],
 };
 
