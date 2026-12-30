@@ -31,6 +31,7 @@ le bouton de langue du menu s'en sert.
 | Hooparo confidentialité | `/hooparo/confidentialite/` | `/en/hooparo/privacy/` |
 | Hooparo conditions | `/hooparo/conditions/` | `/en/hooparo/terms/` |
 | Atout Tarot | `/atout-tarot/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-tarot/` (+ `support/`, `privacy/`, `terms/`) |
+| Atout Belote | `/atout-belote/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-belote/` (+ `support/`, `privacy/`, `terms/`) |
 | Belote Royale | `/belote-royale/` (+ `support/`, `confidentialite/`, `conditions/`, `supprimer-mon-compte/`) | `/en/belote-royale/` (+ `support/`, `privacy/`, `terms/`, `delete-account/`) |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` |
 
