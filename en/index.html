@@ -16,57 +16,42 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/royale.css">
   <script src="/assets/site.js"></script>
+  <script src="/assets/royale.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-paper font-sans text-ink" data-alt="/">
 <site-header></site-header>
 <main id="content">
 <!-- Hero -->
-  <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-14 lg:grid-cols-[1.1fr_1fr] lg:pt-20">
-    <div>
-      <p class="rise inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-sm font-medium ring-1 ring-line"><span class="size-2 rounded-full bg-orange"></span>Senior software engineer · Lead Laravel and Symfony developer</p>
-      <h1 class="rise mt-6 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl" style="--i:1">Clean code at the desk, better teams on the court.</h1>
-      <p class="rise mt-6 max-w-xl text-lg leading-relaxed text-muted" style="--i:2">Almost 15 years designing, evolving and running business-critical web applications and APIs: healthcare, e-commerce, charities, sport. A former high-level basketball player and now a coach, I also build tools for coaches: Coach Basket and Hooparo.</p>
-      <div class="rise mt-8 flex flex-wrap gap-3" style="--i:3">
-        <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2 text-sm font-semibold text-paper transition hover:bg-orange hover:text-ink">Get in touch</a>
-        <a data-link="linkedin" href="#" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition hover:-translate-y-0.5 bg-white text-ink ring-line hover:ring-ink" target="_blank" rel="me noopener"><span data-icon="linkedin"></span>LinkedIn</a>
-        <a data-link="github" href="#" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition hover:-translate-y-0.5 bg-white text-ink ring-line hover:ring-ink" target="_blank" rel="me noopener"><span data-icon="github"></span>GitHub</a>
-        <a data-link="malt" href="#" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition hover:-translate-y-0.5 bg-white text-ink ring-line hover:ring-ink" target="_blank" rel="me noopener"><span data-icon="malt"></span>Malt</a>
-        <a data-link="cv" href="#" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition hover:-translate-y-0.5 bg-white text-ink ring-line hover:ring-ink">↓ Download my résumé</a>
+  <section class="px-3 pt-1 sm:px-5">
+    <div class="mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-navy px-7 text-white sm:px-14">
+      <div class="grid items-center gap-10 pb-10 pt-12 lg:grid-cols-[1.15fr_1fr] lg:pb-12 lg:pt-14">
+        <div>
+          <p class="rise font-medium text-white/75">Senior software engineer, lead Laravel and Symfony developer</p>
+          <h1 class="rise mt-4 text-balance font-display text-[2.6rem] font-extrabold leading-[1.03] tracking-tight sm:text-6xl" style="--i:1">Web and mobile apps built to last.</h1>
+          <p class="rise mt-6 max-w-xl text-lg leading-relaxed text-white/80" style="--i:2">Almost 15 years designing, evolving and running business-critical platforms. A former high-level basketball player and now a coach, I also build my own apps.</p>
+          <div class="rise mt-8 flex flex-wrap gap-3" style="--i:3">
+            <a href="#contact" class="rounded-full bg-orange px-6 py-3 font-semibold text-ink transition-colors hover:bg-white">Get in touch</a>
+            <a data-link="cv" href="#" class="rounded-full px-6 py-3 font-semibold ring-1 ring-white/35 transition-colors hover:bg-white hover:text-ink">Download my CV</a>
+          </div>
+          <div class="rise mt-7 flex flex-wrap gap-x-6 gap-y-3 font-medium" style="--i:4"><a data-link="linkedin" href="#" class="inline-flex items-center gap-2 text-white/75 transition-colors hover:text-white" target="_blank" rel="me noopener"><span data-icon="linkedin"></span>LinkedIn</a><a data-link="github" href="#" class="inline-flex items-center gap-2 text-white/75 transition-colors hover:text-white" target="_blank" rel="me noopener"><span data-icon="github"></span>GitHub</a><a data-link="malt" href="#" class="inline-flex items-center gap-2 text-white/75 transition-colors hover:text-white" target="_blank" rel="me noopener"><span data-icon="malt"></span>Malt</a></div>
+        </div>
+        <svg viewBox="0 0 520 440" class="mx-auto w-full max-w-md lg:max-w-none" role="img" aria-label="Play board: the ball goes from data to API, web, AI and mobile, then into the basket">
+          <g fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"><rect x="12" y="20" width="496" height="408" rx="10"/><path d="M190 20v160h140V20M190 180a70 70 0 0 0 140 0M58 20v72a202 202 0 0 0 404 0V20M190 428a70 70 0 0 1 140 0"/></g>
+          <path d="M232 46h56" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          <circle class="play-net" cx="260" cy="66" r="17" fill="none" stroke="#ff7019" stroke-width="5"/>
+          <path class="play-line" pathLength="1" d="M260 396 L112 312 L92 158 L260 238 L424 168 Q408 34 260 66" fill="none" stroke="#ff7019" stroke-width="3" stroke-linejoin="round"/>
+          <g fill="#fff" font-family="Instrument Sans, system-ui, sans-serif" font-size="18" font-weight="600"><rect x="223" y="377" width="74" height="38" rx="19" fill="#0a1f47" stroke="#fff" stroke-width="2"/><text x="260" y="402" text-anchor="middle">Data</text><rect x="79" y="293" width="66" height="38" rx="19" fill="#0a1f47" stroke="#fff" stroke-width="2"/><text x="112" y="318" text-anchor="middle">API</text><rect x="59" y="139" width="66" height="38" rx="19" fill="#0a1f47" stroke="#fff" stroke-width="2"/><text x="92" y="164" text-anchor="middle">Web</text><rect x="227" y="219" width="66" height="38" rx="19" fill="#0a1f47" stroke="#fff" stroke-width="2"/><text x="260" y="244" text-anchor="middle">AI</text><rect x="377" y="149" width="94" height="38" rx="19" fill="#0a1f47" stroke="#fff" stroke-width="2"/><text x="424" y="174" text-anchor="middle">Mobile</text></g>
+          <g class="play-ball"><circle r="13" fill="#ff7019" stroke="#0a1f47" stroke-width="2"/><path d="M-13 0h26M0-13v26" stroke="#0a1f47" stroke-width="1.5"/></g>
+        </svg>
       </div>
-      <p class="rise mt-6 inline-flex items-center gap-2 text-sm font-medium text-muted" style="--i:4"><span class="size-2 animate-pulse rounded-full bg-green-500"></span>Available now · Freelance or full-time · Remote or hybrid</p>
-    </div>
-    <div class="rise" style="--i:2">
-      <svg viewBox="0 0 480 420" class="w-full" role="img" aria-label="Illustration: a basketball half-court and some code">
-  <defs>
-    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7d0"/><stop offset="1" stop-color="#ecd3ad"/></linearGradient>
-  </defs>
-  <rect x="10" y="10" width="460" height="400" rx="36" fill="url(#wood)"/>
-  <g stroke="#b8894f" stroke-opacity=".35" stroke-width="1">
-    <path d="M10 70h460M10 130h460M10 190h460M10 250h460M10 310h460M10 370h460"/>
-  </g>
-  <g fill="none" stroke="#10131c" stroke-width="3" stroke-linecap="round">
-    <rect x="40" y="40" width="400" height="340" rx="6"/>
-    <rect x="170" y="40" width="140" height="150"/>
-    <path d="M170 190a70 70 0 0 0 140 0"/>
-    <path d="M70 40v70a170 170 0 0 0 340 0V40"/>
-    <path d="M200 380a40 40 0 0 1 80 0"/>
-    <path d="M215 72h50"/>
-  </g>
-  <circle cx="240" cy="88" r="12" fill="none" stroke="#ff7019" stroke-width="4"/>
-  <g transform="translate(332 262)">
-    <circle r="46" fill="#ff7019"/>
-    <g fill="none" stroke="#10131c" stroke-width="3"><path d="M-46 0h92M0-46v92"/><path d="M-32-33a46 46 0 0 1 0 66M32-33a46 46 0 0 0 0 66"/></g>
-  </g>
-  <g transform="translate(64 252)" font-family="ui-monospace, Menlo, monospace" font-size="15">
-    <rect width="190" height="104" rx="14" fill="#10131c"/>
-    <text x="16" y="30" fill="#faf7f2"><tspan fill="#ff7019">Route</tspan>::get(</text>
-    <text x="16" y="54" fill="#faf7f2">  <tspan fill="#9fd3a8">'/equipe'</tspan>,</text>
-    <text x="16" y="78" fill="#faf7f2">  Playbook<tspan fill="#8ab4ff">::class</tspan></text>
-    <text x="16" y="96" fill="#faf7f2">);</text>
-  </g>
-</svg>
+      <dl class="grid gap-x-10 gap-y-5 border-t border-white/15 py-7 sm:grid-cols-3">
+        <div><dt class="font-semibold">Experience</dt><dd class="mt-1 text-white/70">Almost 15 years, in teams and as a lead</dd></div>
+        <div><dt class="font-semibold">Sectors</dt><dd class="mt-1 text-white/70">Healthcare, e-commerce, charities, sport</dd></div>
+        <div><dt class="font-semibold"><span class="mr-2 inline-block size-2.5 rounded-full bg-green-400"></span>Available now</dt><dd class="mt-1 text-white/70">Freelance or full-time, remote or hybrid</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -96,62 +81,65 @@
   <section id="apps" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-12">
     <h2 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">My apps</h2>
     <p class="mt-3 max-w-2xl text-lg text-muted">Tools I use myself. Each app has its own page, support and privacy policy.</p>
-    <div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      <a href="/coach-basket/" class="group relative flex flex-col overflow-hidden rounded-3xl p-7 text-white transition hover:-translate-y-1 hover:shadow-2xl" style="background: radial-gradient(120% 90% at 100% 0%, #f08a3c66 0%, transparent 55%), #1e2a44;">
-        <div class="flex items-start justify-between gap-4">
-          <img src="/images/apps/coach-basket/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] shadow-lg ring-1 ring-white/20">
-          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Live</span>
-        </div>
-        <h3 class="mt-8 font-display text-2xl font-bold">Coach Basket</h3>
-        <p class="mt-2 flex-1 text-white/80">The free app for basketball coaches: practices, animated plays, French league games and stats (in French).</p>
-        <div class="mt-6 flex flex-wrap items-center gap-2"><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">Web</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPhone</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">Android</span>
-          <span class="ml-auto font-semibold transition group-hover:translate-x-1">Discover →</span>
-        </div>
-      </a>
-      <a href="/en/hooparo/" class="group relative flex flex-col overflow-hidden rounded-3xl p-7 text-white transition hover:-translate-y-1 hover:shadow-2xl" style="background: radial-gradient(120% 90% at 100% 0%, #FF701966 0%, transparent 55%), #0A1F47;">
-        <div class="flex items-start justify-between gap-4">
-          <img src="/images/apps/hooparo/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] shadow-lg ring-1 ring-white/20">
-          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">On the App Store</span>
-        </div>
-        <h3 class="mt-8 font-display text-2xl font-bold">Hooparo</h3>
-        <p class="mt-2 flex-1 text-white/80">Your basketball game stats, right from the bench.</p>
-        <div class="mt-6 flex flex-wrap items-center gap-2"><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPhone</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPad</span>
-          <span class="ml-auto font-semibold transition group-hover:translate-x-1">Discover →</span>
+    <h3 class="mt-10 font-display text-xl font-bold">For basketball coaches</h3>
+    <div class="mt-4 grid gap-5 lg:grid-cols-[2fr_1fr]">
+      <a href="/coach-basket/" class="group relative overflow-hidden rounded-[2rem] text-white transition hover:-translate-y-1 hover:shadow-2xl flex flex-col px-7 pt-7 sm:px-10 sm:pt-10" style="background:linear-gradient(160deg,#24365f,#16203a)">
+        <div class="flex items-start justify-between gap-4"><img src="/images/apps/coach-basket/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] ring-1 ring-white/20"><span class="shrink-0 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Online</span></div>
+        <h4 class="mt-6 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Coach Basket</h4>
+        <p class="mt-3 text-xl font-medium" style="color:#ffa25c">All your basketball in one place.</p>
+        <p class="mt-2 max-w-xl text-lg leading-relaxed text-white/80">The free app for coaches: plan practices, draw animated plays, follow your French league games and stats (in French).</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">Web</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPhone</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">Android</span></div>
+        <div><span class="mt-6 inline-block font-semibold underline decoration-white/40 underline-offset-4 transition group-hover:decoration-white">Discover</span></div>
+        <div class="relative mt-9 pr-[14%]">
+          <img src="/images/apps/coach-basket/desktop-accueil.webp" alt="The Coach Basket dashboard" width="1500" height="938" loading="lazy" class="-mb-6 h-auto w-full rounded-t-2xl border-4 border-b-0 border-ink shadow-2xl">
+          <img src="/images/apps/coach-basket/mobile-schema.webp" alt="Coach Basket on a phone" width="640" height="1386" loading="lazy" class="absolute right-0 top-[12%] h-auto w-[27%] rounded-[1.2rem] border-4 border-ink shadow-2xl sm:rounded-[1.7rem]">
         </div>
       </a>
-      <a href="/en/atout-tarot/" class="group relative flex flex-col overflow-hidden rounded-3xl p-7 text-white transition hover:-translate-y-1 hover:shadow-2xl" style="background: radial-gradient(120% 90% at 100% 0%, #FFC74A40 0%, transparent 55%), #1F2C86;">
-        <div class="flex items-start justify-between gap-4">
-          <img src="/images/apps/atout-tarot/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] shadow-lg ring-1 ring-white/20">
-          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">On the stores</span>
-        </div>
-        <h3 class="mt-8 font-display text-2xl font-bold">Atout Tarot</h3>
-        <p class="mt-2 flex-1 text-white/80">Tarot scores, no pen or paper.</p>
-        <div class="mt-6 flex flex-wrap items-center gap-2"><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPhone</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">Android</span>
-          <span class="ml-auto font-semibold transition group-hover:translate-x-1">Discover →</span>
-        </div>
+      <a href="/en/hooparo/" class="group relative overflow-hidden rounded-[2rem] text-white transition hover:-translate-y-1 hover:shadow-2xl flex flex-col px-7 pt-7 sm:px-9 sm:pt-9" style="background:linear-gradient(160deg,#0f2d66,#0A1F47)">
+        <div class="flex items-start justify-between gap-4"><img src="/images/apps/hooparo/icon.png" alt="" width="64" height="64" class="size-16 rounded-[18px] ring-1 ring-white/20"><span class="shrink-0 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">On the App Store</span></div>
+        <h4 class="mt-6 font-display text-2xl font-bold sm:text-3xl">Hooparo</h4>
+        <p class="mt-2 leading-relaxed text-white/80">Your basketball game stats, right from the bench.</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPhone</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPad</span></div>
+        <div><span class="mt-6 inline-block font-semibold underline decoration-white/40 underline-offset-4 transition group-hover:decoration-white">Discover</span></div>
+        <div class="relative mt-8 h-72 lg:h-auto lg:min-h-64 lg:flex-1"><img src="/images/apps/hooparo/en-1.jpg" alt="" width="506" height="1100" loading="lazy" class="absolute left-1/2 top-0 h-auto w-48 -translate-x-1/2 rounded-[1.9rem] border-4 border-ink shadow-2xl"></div>
       </a>
-      <a href="/en/atout-belote/" class="group relative flex flex-col overflow-hidden rounded-3xl p-7 text-white transition hover:-translate-y-1 hover:shadow-2xl" style="background: radial-gradient(120% 90% at 100% 0%, #D5F25A40 0%, transparent 55%), #0C3B2E;">
-        <div class="flex items-start justify-between gap-4">
-          <img src="/images/apps/atout-belote/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] shadow-lg ring-1 ring-white/20">
-          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Coming soon</span>
+    </div>
+    <h3 class="mt-12 font-display text-xl font-bold">For keeping score</h3>
+    <div class="mt-4 grid gap-5 lg:grid-cols-2">
+      <a href="/en/atout-tarot/" class="group relative overflow-hidden rounded-[2rem] text-white transition hover:-translate-y-1 hover:shadow-2xl grid grid-cols-[1fr_auto] gap-6 px-7 pt-7 sm:gap-8 sm:px-9 sm:pt-9" style="background:#1F2C86">
+        <div class="pb-8">
+          <img src="/images/apps/atout-tarot/icon.png" alt="" width="64" height="64" class="size-16 rounded-[18px] ring-1 ring-white/20">
+          <h4 class="mt-6 font-display text-2xl font-bold sm:text-3xl">Atout Tarot</h4>
+          <p class="mt-2 leading-relaxed text-white/80">Tarot scores, no pen or paper.</p>
+          <p class="mt-4 text-sm font-semibold">On the stores</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPhone</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">Android</span></div>
+          <span class="mt-6 inline-block font-semibold underline decoration-white/40 underline-offset-4 transition group-hover:decoration-white">Discover</span>
         </div>
-        <h3 class="mt-8 font-display text-2xl font-bold">Atout Belote</h3>
-        <p class="mt-2 flex-1 text-white/80">Belote scores, no pen or paper.</p>
-        <div class="mt-6 flex flex-wrap items-center gap-2"><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPhone</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">Android</span>
-          <span class="ml-auto font-semibold transition group-hover:translate-x-1">Discover →</span>
-        </div>
+        <img src="/images/apps/atout-tarot/en-partie.webp" alt="" width="640" height="1391" loading="lazy" class="-mb-40 h-auto w-32 self-start rounded-[1.4rem] border-4 border-ink shadow-2xl sm:w-48 sm:rounded-[1.9rem]">
       </a>
-      <a href="/en/belote-royale/" class="group relative flex flex-col overflow-hidden rounded-3xl p-7 text-white transition hover:-translate-y-1 hover:shadow-2xl" style="background: radial-gradient(120% 90% at 100% 0%, #f3c86655 0%, transparent 55%), #064a34;">
-        <div class="flex items-start justify-between gap-4">
-          <img src="/images/apps/belote-royale/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] shadow-lg ring-1 ring-white/20">
-          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Coming soon</span>
+      <a href="/en/atout-belote/" class="group relative overflow-hidden rounded-[2rem] text-white transition hover:-translate-y-1 hover:shadow-2xl grid grid-cols-[1fr_auto] gap-6 px-7 pt-7 sm:gap-8 sm:px-9 sm:pt-9" style="background:#0E4B3A">
+        <div class="pb-8">
+          <img src="/images/apps/atout-belote/icon.png" alt="" width="64" height="64" class="size-16 rounded-[18px] ring-1 ring-white/20">
+          <h4 class="mt-6 font-display text-2xl font-bold sm:text-3xl">Atout Belote</h4>
+          <p class="mt-2 leading-relaxed text-white/80">Belote scores, no pen or paper.</p>
+          <p class="mt-4 text-sm font-semibold">Coming soon</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPhone</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">Android</span></div>
+          <span class="mt-6 inline-block font-semibold underline decoration-white/40 underline-offset-4 transition group-hover:decoration-white">Discover</span>
         </div>
-        <h3 class="mt-8 font-display text-2xl font-bold">Belote Royale</h3>
-        <p class="mt-2 flex-1 text-white/80">Online belote with real players, among friends or in leagues.</p>
-        <div class="mt-6 flex flex-wrap items-center gap-2"><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPhone</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">iPad</span><span class="rounded-full px-3 py-1 text-xs font-semibold ring-1 bg-white/10 text-white ring-white/20">Android</span>
-          <span class="ml-auto font-semibold transition group-hover:translate-x-1">Discover →</span>
-        </div>
+        <img src="/images/apps/atout-belote/en-partie.webp" alt="" width="640" height="1391" loading="lazy" class="-mb-40 h-auto w-32 self-start rounded-[1.4rem] border-4 border-ink shadow-2xl sm:w-48 sm:rounded-[1.9rem]">
       </a>
+    </div>
+    <h3 class="mt-12 font-display text-xl font-bold">For playing online</h3>
+    <div class="mt-4 grid items-center gap-8 rounded-[2rem] px-5 py-8 text-white sm:px-10 sm:py-10 lg:grid-cols-[1fr_1.9fr]" style="background:radial-gradient(90% 120% at 80% 40%,#0f7a54,#053b2a 60%,#02211a)">
+      <div class="px-2 sm:px-0">
+        <div class="flex items-start justify-between gap-4"><img src="/images/apps/belote-royale/icon.png" alt="" width="80" height="80" class="size-20 rounded-[22px] ring-1 ring-white/20"><span class="shrink-0 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Coming soon</span></div>
+        <h4 class="mt-6 font-display text-4xl font-extrabold tracking-tight">Belote Royale</h4>
+        <p class="mt-3 text-xl font-medium" style="color:#f3c866">Online belote with real players.</p>
+        <p class="mt-2 text-lg leading-relaxed text-white/80">Play with friends in a private room or climb the leagues, with your own table, mascot and effects.</p>
+        <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPhone</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">iPad</span><span class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/20">Android</span></div>
+        <a href="/en/belote-royale/" class="mt-7 inline-block rounded-full px-6 py-3 font-semibold text-ink transition hover:brightness-110" style="background:#f3c866">Discover Belote Royale</a>
+      </div>
+      <royale-table></royale-table>
     </div>
   </section>
 

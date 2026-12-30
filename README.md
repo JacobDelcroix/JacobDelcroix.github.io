@@ -14,6 +14,8 @@ On modifie un fichier, on pousse sur `main`, GitHub Pages publie.
 | Menu, pied de page, liste des apps | `assets/site.js` |
 | Couleurs et polices (thème Tailwind) | `assets/site.js`, bloc `@theme` |
 | Mise en forme des pages de texte | `assets/site.css` (classe `.doc`) |
+| Accueil : apps par familles | `index.html` et `en/index.html`, section `#apps` |
+| Table animée de Belote Royale | `assets/royale.js` et `assets/royale.css`, images dans `images/apps/belote-royale/scene/` |
 | Une page | son `index.html` dans le dossier qui porte son URL |
 | Images | `images/apps/{app}/` |
 
@@ -52,7 +54,7 @@ Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
 
 1. Copier le dossier `hooparo/` (et `en/hooparo/`) sous le nom de l'app, adapter les textes.
 2. Mettre l'icône (512 px) et les captures dans `images/apps/{app}/`.
-3. Ajouter l'app dans `SITE.apps` (`assets/site.js`), sur l'accueil (`index.html`, `en/index.html`)
+3. Ajouter l'app dans `SITE.apps` (`assets/site.js`), dans sa famille sur l'accueil (`index.html`, `en/index.html`)
    et dans `sitemap.xml`.
 
 ## En local

@@ -1,0 +1,31 @@
+/* La table animée de Belote Royale, sur l'accueil. Tout est en cqw : la scène
+   garde ses proportions à toutes les tailles. */
+.royale { --felt: #0f7a54; --deep: #04412e; --line: #f3c866; --back: #0b7a53; container-type: inline-size; position: relative; aspect-ratio: 16 / 9.6; overflow: hidden; border-radius: 1.25rem; border: 5px solid #10131c; background: #04412e; font-family: "Instrument Sans", system-ui, sans-serif; user-select: none; }
+.royale > * { position: absolute; }
+.royale .felt { inset: 0; background: radial-gradient(75% 90% at 50% 45%, var(--felt), var(--deep)); transition: opacity .9s; }
+.royale .frame { left: 25%; right: 25%; top: 24%; bottom: 27%; border: .35cqw solid var(--line); border-radius: 1.6cqw; opacity: .55; transition: border-color .9s; }
+.royale .frame::after { content: ""; position: absolute; left: 50%; top: 50%; width: 21cqw; height: 21cqw; translate: -50% -50%; border: .3cqw solid var(--line); border-radius: 50%; transition: border-color .9s; }
+.royale .name { left: 28%; top: 43%; color: var(--line); font-weight: 600; font-size: 2.2cqw; line-height: 1.15; opacity: .75; transition: color .9s; }
+.royale .theme { right: 28%; top: 43%; width: 9cqw; text-align: right; color: var(--line); font-weight: 600; font-size: 2.2cqw; line-height: 1.15; opacity: .75; transition: color .9s; }
+.royale .seat { width: 9cqw; text-align: center; }
+.royale .seat img { display: block; width: 7.4cqw; height: 7.4cqw; margin: 0 auto; border-radius: 50%; border: .45cqw solid #f3c866; object-fit: cover; transition: box-shadow .25s; }
+.royale .seat.turn img { box-shadow: 0 0 0 .7cqw #ffe39c88; }
+.royale .seat span { display: block; margin-top: -.9cqw; position: relative; background: #04261b; color: #fff; border: .2cqw solid #f3c866; border-radius: .7cqw; font-weight: 600; font-size: 1.9cqw; line-height: 1.5; }
+.royale .mascot { height: 9.5cqw; width: auto; transform-origin: 50% 100%; }
+.royale .fan { width: 15cqw; height: 10cqw; }
+.royale .fan i { position: absolute; left: 50%; top: 50%; width: 5cqw; height: 7.2cqw; margin: -3.6cqw 0 0 -2.5cqw; border: .4cqw solid #fff; border-radius: .7cqw; background: repeating-linear-gradient(45deg, #ffffff30 0 .4cqw, transparent .4cqw .9cqw), repeating-linear-gradient(-45deg, #ffffff30 0 .4cqw, transparent .4cqw .9cqw), var(--back); transform-origin: 50% 140%; transition: background-color .9s; }
+.royale .card { width: 9cqw; height: 13cqw; margin: -6.5cqw 0 0 -4.5cqw; background: #fffdf8; border-radius: 1cqw; box-shadow: 0 .5cqw 1.4cqw #0007; color: #14161f; font-weight: 700; }
+.royale .card.red { color: #d3141f; }
+.royale .card b { position: absolute; left: .8cqw; top: .3cqw; font-size: 3.6cqw; line-height: 1.05; letter-spacing: -.06em; }
+.royale .card small { position: absolute; left: .9cqw; top: 4cqw; font-size: 2.3cqw; line-height: 1; }
+.royale .card em { position: absolute; right: .7cqw; bottom: .4cqw; font-size: 6.4cqw; font-style: normal; line-height: 1; }
+.royale .score { right: 2%; top: 3%; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2cqw; background: #04261be6; border: .2cqw solid #f3c866; border-radius: 1.2cqw; padding: .9cqw 1.8cqw; text-align: center; color: #fff; }
+.royale .score span { font-size: 1.8cqw; font-weight: 600; }
+.royale .score strong { font-size: 4.2cqw; line-height: 1.05; font-variant-numeric: tabular-nums; min-width: 5cqw; }
+.royale .score strong + strong { color: #f3c866; }
+.royale .trump { left: 2%; top: 3%; background: #04261be6; border: .2cqw solid #f3c866; border-radius: 1.2cqw; padding: .9cqw 1.6cqw; color: #fff; font-size: 1.9cqw; font-weight: 600; display: flex; align-items: center; gap: .9cqw; }
+.royale .trump b { background: #fffdf8; color: #14161f; border-radius: .6cqw; padding: 0 .8cqw; font-size: 2.8cqw; line-height: 1.35; }
+.royale .shout { left: 50%; top: 46%; translate: -50% -50%; color: #ffe39c; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: 9cqw; letter-spacing: -.02em; -webkit-text-stroke: .9cqw #04261b; paint-order: stroke fill; opacity: 0; white-space: nowrap; }
+.royale button { right: 2%; bottom: 3.5%; z-index: 5; width: max(32px, 5cqw); aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: #fffdf8; color: #04261b; cursor: pointer; }
+.royale button svg { width: 45%; }
+@media (max-width: 640px) { .royale { aspect-ratio: 16 / 11; } }

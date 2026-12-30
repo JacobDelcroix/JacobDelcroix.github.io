@@ -3,8 +3,11 @@
 html { scroll-behavior: smooth; }
 body { -webkit-font-smoothing: antialiased; }
 
+/* Without a box of its own, the header can stick to the whole page. */
+site-header:defined { display: contents; }
+
 /* Hide the chrome until the custom elements render, so the page doesn't jump. */
-site-header:not(:defined), site-footer:not(:defined) { display: block; min-height: 61px; }
+site-header:not(:defined), site-footer:not(:defined) { display: block; min-height: 64px; }
 
 .doc { color: #2b2f3a; line-height: 1.75; font-size: 1.0625rem; }
 .doc h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 1.5rem; font-weight: 700; color: #10131c; margin: 2.5rem 0 .75rem; letter-spacing: -.01em; }
@@ -27,4 +30,15 @@ site-header:not(:defined), site-footer:not(:defined) { display: block; min-heigh
 @media (prefers-reduced-motion: no-preference) {
   .rise { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 80ms); }
   @keyframes rise { from { transform: translateY(14px); } to { transform: none; } }
+}
+
+/* Home page: the play board. The passes draw themselves once, then the ball goes in. */
+.play-ball { offset-path: path("M260 396 L112 312 L92 158 L260 238 L424 168 Q408 34 260 66"); offset-distance: 100%; offset-rotate: 0deg; }
+@media (prefers-reduced-motion: no-preference) {
+  .play-ball { animation: play-ball 4.2s .7s cubic-bezier(.5,0,.3,1) both; }
+  .play-line { stroke-dasharray: 1 !important; animation: play-line 4.2s .7s cubic-bezier(.5,0,.3,1) both; }
+  .play-net { transform-origin: 260px 66px; animation: play-net .5s 4.7s ease-out; }
+  @keyframes play-ball { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  @keyframes play-line { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes play-net { 40% { transform: scale(1.35); } }
 }

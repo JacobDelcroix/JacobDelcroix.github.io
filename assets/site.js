@@ -48,8 +48,8 @@ document.write(`<style type="text/tailwindcss">
   const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
   const root = lang === 'en' ? '/en/' : '/';
   const t = {
-    fr: { apps: 'Apps', about: 'Parcours', contact: 'Contact', legal: 'Mentions légales', switch: 'English', switchLabel: 'Voir cette page en anglais', skip: 'Aller au contenu', made: 'Développeur web et mobile, à Lille.', menu: 'Menu' },
-    en: { apps: 'Apps', about: 'Background', contact: 'Contact', legal: 'Legal notice', switch: 'Français', switchLabel: 'View this page in French', skip: 'Skip to content', made: 'Web and mobile developer, based in Lille, France.', menu: 'Menu' },
+    fr: { apps: 'Apps', about: 'Parcours', contact: 'Contact', reach: 'Me contacter', legal: 'Mentions légales', switch: 'English', switchLabel: 'Voir cette page en anglais', skip: 'Aller au contenu', made: 'Développeur web et mobile, à Lille.', menu: 'Menu' },
+    en: { apps: 'Apps', about: 'Background', contact: 'Contact', reach: 'Get in touch', legal: 'Legal notice', switch: 'Français', switchLabel: 'View this page in French', skip: 'Skip to content', made: 'Web and mobile developer, based in Lille, France.', menu: 'Menu' },
   }[lang];
 
   const appHref = (app) => (lang === 'en' && app.en ? '/en/' : '/') + app.slug + '/';
@@ -66,39 +66,47 @@ document.write(`<style type="text/tailwindcss">
   class SiteHeader extends HTMLElement {
     connectedCallback() {
       const alt = document.body.dataset.alt;
-      const appLinks = SITE.apps.map((a) => `<a href="${appHref(a)}" class="block rounded-lg px-3 py-2 hover:bg-ink/5">${a.name}</a>`).join('');
+      const appLinks = SITE.apps.map((a) => `<a href="${appHref(a)}" class="flex items-center gap-3 rounded-xl px-2.5 py-2 hover:bg-ink/5"><img src="/images/apps/${a.slug}/icon.png" alt="" width="32" height="32" class="size-8 rounded-lg">${a.name}</a>`).join('');
+      const link = 'rounded-full px-3.5 py-2 text-ink/75 transition-colors hover:bg-ink/5 hover:text-ink';
+      const other = lang === 'en' ? 'fr' : 'en';
       this.innerHTML = `
         <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">${t.skip}</a>
-        <header class="sticky top-0 z-40 border-b border-line/70 bg-paper/85 backdrop-blur">
-          <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
-            <a href="${root}" class="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight">
-              <span class="grid size-9 place-items-center rounded-xl bg-ink text-paper">JD</span>
-              <span>Jacob Delcroix</span>
+        <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur-md">
+          <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5">
+            <a href="${root}" class="flex items-center gap-2.5 font-display text-[1.2rem] font-extrabold tracking-tight">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="size-6"><circle cx="12" cy="12" r="12" fill="#ff7019"/><path d="M0 12h24M12 0v24M4 3a12.7 12.7 0 0 1 0 18M20 3a12.7 12.7 0 0 0 0 18" fill="none" stroke="#10131c" stroke-width="1.5"/></svg>
+              Jacob Delcroix
             </a>
-            <nav class="hidden items-center gap-1 text-sm font-medium md:flex">
+            <nav class="hidden items-center gap-1 text-[.95rem] font-medium md:flex">
               <div class="group relative">
-                <a href="${root}#apps" class="rounded-lg px-3 py-2 hover:bg-ink/5">${t.apps}</a>
-                <div class="invisible absolute right-0 top-full w-48 rounded-xl border border-line bg-paper p-1.5 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">${appLinks}</div>
+                <a href="${root}#apps" class="${link} inline-flex items-center gap-1.5">${t.apps}<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" class="size-2.5 transition-transform group-hover:rotate-180"><path d="m2 4 4 4 4-4"/></svg></a>
+                <div class="invisible absolute left-1/2 top-full w-60 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"><div class="rounded-2xl border border-line bg-white p-2 shadow-xl">${appLinks}</div></div>
               </div>
-              <a href="${root}#parcours" class="rounded-lg px-3 py-2 hover:bg-ink/5">${t.about}</a>
-              <a href="${root}#contact" class="rounded-lg px-3 py-2 hover:bg-ink/5">${t.contact}</a>
-              ${alt ? `<a href="${alt}" hreflang="${lang === 'en' ? 'fr' : 'en'}" aria-label="${t.switchLabel}" class="ml-2 rounded-full border border-line px-3 py-1.5 hover:border-ink">${t.switch}</a>` : ''}
+              <a href="${root}#parcours" class="${link}">${t.about}</a>
+              ${alt ? `<a href="${alt}" hreflang="${other}" aria-label="${t.switchLabel}" class="${link}">${t.switch}</a>` : ''}
+              <a href="${root}#contact" class="ml-2 rounded-full bg-ink px-5 py-2 font-semibold text-paper transition-colors hover:bg-orange hover:text-ink">${t.reach}</a>
             </nav>
-            <button type="button" class="rounded-lg border border-line px-3 py-1.5 text-sm font-medium md:hidden" aria-expanded="false" data-menu-toggle>${t.menu}</button>
+            <button type="button" class="-mr-2 grid size-11 place-items-center rounded-full hover:bg-ink/5 md:hidden" aria-expanded="false" aria-label="${t.menu}" data-menu-toggle>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" class="size-6"><path d="M4 8h16M4 16h16"/></svg>
+            </button>
           </div>
-          <div class="hidden border-t border-line px-5 py-3 text-sm font-medium md:hidden" data-menu>
+          <div class="hidden max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-line px-4 pb-6 pt-3 font-medium md:hidden" data-menu>
             ${appLinks}
-            <a href="${root}#parcours" class="block rounded-lg px-3 py-2">${t.about}</a>
-            <a href="${root}#contact" class="block rounded-lg px-3 py-2">${t.contact}</a>
-            ${alt ? `<a href="${alt}" class="block rounded-lg px-3 py-2">${t.switch}</a>` : ''}
+            <div class="mt-3 border-t border-line pt-3">
+              <a href="${root}#parcours" class="block rounded-xl px-2.5 py-2.5">${t.about}</a>
+              ${alt ? `<a href="${alt}" hreflang="${other}" class="block rounded-xl px-2.5 py-2.5">${t.switch}</a>` : ''}
+              <a href="${root}#contact" class="mt-3 block rounded-full bg-ink px-5 py-3 text-center font-semibold text-paper">${t.reach}</a>
+            </div>
           </div>
         </header>`;
       const toggle = this.querySelector('[data-menu-toggle]');
       const menu = this.querySelector('[data-menu]');
-      toggle.addEventListener('click', () => {
-        const open = menu.classList.toggle('hidden') === false;
+      const show = (open) => {
+        menu.classList.toggle('hidden', !open);
         toggle.setAttribute('aria-expanded', String(open));
-      });
+      };
+      toggle.addEventListener('click', () => show(menu.classList.contains('hidden')));
+      menu.addEventListener('click', (event) => { if (event.target.closest('a')) show(false); });
     }
   }
 
