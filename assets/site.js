@@ -26,6 +26,7 @@ window.SITE = {
     { slug: 'atout-tarot', name: 'Atout Tarot', en: true },
     { slug: 'atout-belote', name: 'Atout Belote', en: true },
     { slug: 'belote-royale', name: 'Belote Royale', en: true },
+    { slug: 'busted', name: 'Grillé !', nameEn: 'Busted!', en: true },
   ],
 };
 
@@ -53,6 +54,7 @@ document.write(`<style type="text/tailwindcss">
   }[lang];
 
   const appHref = (app) => (lang === 'en' && app.en ? '/en/' : '/') + app.slug + '/';
+  const appName = (app) => (lang === 'en' && app.nameEn) || app.name;
   const legalHref = lang === 'en' ? '/en/legal-notice/' : '/mentions-legales/';
 
   const icon = {
@@ -66,7 +68,7 @@ document.write(`<style type="text/tailwindcss">
   class SiteHeader extends HTMLElement {
     connectedCallback() {
       const alt = document.body.dataset.alt;
-      const appLinks = SITE.apps.map((a) => `<a href="${appHref(a)}" class="flex items-center gap-3 rounded-xl px-2.5 py-2 hover:bg-ink/5"><img src="/images/apps/${a.slug}/icon.png" alt="" width="32" height="32" class="size-8 rounded-lg">${a.name}</a>`).join('');
+      const appLinks = SITE.apps.map((a) => `<a href="${appHref(a)}" class="flex items-center gap-3 rounded-xl px-2.5 py-2 hover:bg-ink/5"><img src="/images/apps/${a.slug}/icon.png" alt="" width="32" height="32" class="size-8 rounded-lg">${appName(a)}</a>`).join('');
       const link = 'rounded-full px-3.5 py-2 text-ink/75 transition-colors hover:bg-ink/5 hover:text-ink';
       const other = lang === 'en' ? 'fr' : 'en';
       this.innerHTML = `
@@ -125,7 +127,7 @@ document.write(`<style type="text/tailwindcss">
             </div>
             <div>
               <p class="text-sm font-semibold text-paper">${t.apps}</p>
-              <ul class="mt-3 space-y-2 text-sm">${SITE.apps.map((a) => `<li><a class="hover:text-paper" href="${appHref(a)}">${a.name}</a></li>`).join('')}</ul>
+              <ul class="mt-3 space-y-2 text-sm">${SITE.apps.map((a) => `<li><a class="hover:text-paper" href="${appHref(a)}">${appName(a)}</a></li>`).join('')}</ul>
             </div>
             <div>
               <p class="text-sm font-semibold text-paper">${t.contact}</p>

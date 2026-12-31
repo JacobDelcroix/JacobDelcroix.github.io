@@ -35,6 +35,7 @@ le bouton de langue du menu s'en sert.
 | Atout Tarot | `/atout-tarot/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-tarot/` (+ `support/`, `privacy/`, `terms/`) |
 | Atout Belote | `/atout-belote/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/atout-belote/` (+ `support/`, `privacy/`, `terms/`) |
 | Belote Royale | `/belote-royale/` (+ `support/`, `confidentialite/`, `conditions/`, `supprimer-mon-compte/`) | `/en/belote-royale/` (+ `support/`, `privacy/`, `terms/`, `delete-account/`) |
+| Grillé ! / Busted! | `/busted/` (+ `support/`, `confidentialite/`, `conditions/`) | `/en/busted/` (+ `support/`, `privacy/`, `terms/`) |
 | Mentions légales | `/mentions-legales/` | `/en/legal-notice/` |
 
 ## À ne pas casser
@@ -48,6 +49,8 @@ Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
   `/atout-belote/conditions/` (et leurs versions anglaises).
 - `/belote-royale/confidentialite/`, `/belote-royale/support/`, `/belote-royale/supprimer-mon-compte/`
   (et leurs versions anglaises) : à déclarer dans les stores et AdMob.
+- `/busted/confidentialite/`, `/busted/support/` (et `/en/busted/privacy/`, `/en/busted/support/`) :
+  ouvertes depuis les réglages de Grillé !, à déclarer dans les stores.
 - `/hooparo-site/`, `/hooparo-site/support.html`, `/hooparo-site/privacy.html` : anciennes adresses
   de Hooparo, elles redirigent vers `/hooparo/…` (`#en` mène à la version anglaise).
 - `/apps.json` et `/apps/{app}.json` : la liste « Nos autres apps » lue par les apps.
