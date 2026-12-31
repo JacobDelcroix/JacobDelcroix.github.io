@@ -44,6 +44,8 @@ Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
 - `/app-ads.txt` : lu par AdMob, doit rester à la racine du domaine.
 - `/atout-tarot/confidentialite`, `/en/atout-tarot/privacy`, `/atout-tarot/support`,
   `/atout-tarot/conditions` (et leurs versions anglaises).
+- `/atout-belote/confidentialite/`, `/en/atout-belote/privacy/`, `/atout-belote/support/`,
+  `/atout-belote/conditions/` (et leurs versions anglaises).
 - `/belote-royale/confidentialite/`, `/belote-royale/support/`, `/belote-royale/supprimer-mon-compte/`
   (et leurs versions anglaises) : à déclarer dans les stores et AdMob.
 - `/hooparo-site/`, `/hooparo-site/support.html`, `/hooparo-site/privacy.html` : anciennes adresses
