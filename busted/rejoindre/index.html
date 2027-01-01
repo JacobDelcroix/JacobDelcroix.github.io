@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rejoindre une partie — Grillé !</title>
+  <meta name="description" content="Ouvrez votre invitation dans Grillé ! ou entrez le code de la partie.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://jacobdelcroix.github.io/busted/rejoindre/">
+  <link rel="alternate" hreflang="fr" href="https://jacobdelcroix.github.io/busted/rejoindre/">
+  <link rel="alternate" hreflang="en" href="https://jacobdelcroix.github.io/en/busted/join/">
+  <meta property="og:title" content="Rejoindre une partie — Grillé !">
+  <meta property="og:description" content="Ouvrez votre invitation dans Grillé ! ou entrez le code de la partie.">
+  <meta property="og:image" content="https://jacobdelcroix.github.io/images/apps/busted/partage.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-paper font-sans text-ink" data-alt="/en/busted/join/">
+<site-header></site-header>
+<main id="content">
+<article class="mx-auto max-w-3xl px-5 pt-12">
+    <a href="/busted/" class="inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"><img src="/images/apps/busted/icon.png" alt="" width="32" height="32" class="size-8 rounded-lg">← Retour à Grillé&nbsp;!</a>
+    <h1 class="mt-6 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Rejoindre la partie</h1>
+    <div id="invite" hidden class="mt-8 rounded-3xl border border-line bg-white p-8 text-center">
+      <p class="font-medium text-muted">Code de la partie</p>
+      <p id="code" class="mt-2 font-display text-6xl font-extrabold tracking-widest sm:text-7xl"></p>
+      <a id="open" href="#" class="mt-7 inline-block rounded-full bg-ink px-7 py-4 text-lg font-semibold text-white hover:opacity-90">Ouvrir dans Grillé&nbsp;!</a>
+    </div>
+    <p id="none" hidden class="mt-8 rounded-3xl border border-line bg-white p-8 text-lg">Il manque le code de la partie. Scannez de nouveau le QR code, ou demandez le code à la personne qui a créé la partie.</p>
+    <div class="doc mt-8">
+<h2>Rien ne s’ouvre ?</h2>
+<p>Ouvrez Grillé&nbsp;!, touchez <strong>Chacun son téléphone</strong>, puis <strong>Rejoindre une partie</strong>, et entrez ce code.</p>
+<p>Il faut avoir l’app sur ce téléphone. Elle arrive bientôt sur iPhone, iPad et Android. Rejoindre une partie est gratuit.</p>
+    </div>
+    <script>
+      // Le code est après le « # » : il reste dans le navigateur, le site ne le reçoit pas.
+      function show() {
+        const code = location.hash.slice(1).toUpperCase();
+        const ok = /^[A-HJ-NP-Z]{5}$/.test(code);
+        document.getElementById('invite').hidden = !ok;
+        document.getElementById('none').hidden = ok;
+        if (!ok) return;
+        document.getElementById('code').textContent = code;
+        document.getElementById('open').href = 'com.jacobdelcroix.busted://join#' + code;
+        // Changer de langue garde le code.
+        document.querySelectorAll('site-header a[hreflang]').forEach((a) => (a.hash = code));
+      }
+      show();
+      addEventListener('hashchange', show);
+    </script>
+    <nav class="mt-12 flex flex-wrap gap-2 border-t border-line pt-8"><a href="/busted/" class="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium hover:border-ink">Grillé&nbsp;!</a><a href="/busted/confidentialite/" class="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium hover:border-ink">Confidentialité</a><a href="/busted/conditions/" class="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium hover:border-ink">Conditions d'utilisation</a></nav>
+  </article>
+</main>
+<site-footer></site-footer>
+</body>
+</html>

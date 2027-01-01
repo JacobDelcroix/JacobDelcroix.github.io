@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "4HZFY886RP.com.jacobdelcroix.busted"
+        ],
+        "components": [
+          {
+            "/": "/busted/rejoindre/*"
+          },
+          {
+            "/": "/en/busted/join/*"
+          }
+        ]
+      }
+    ]
+  }
+}
