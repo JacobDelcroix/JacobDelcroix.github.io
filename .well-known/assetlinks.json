@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jacobdelcroix.busted",
+      "sha256_cert_fingerprints": [
+        "7F:43:22:65:81:DC:F2:92:65:4E:8D:F1:8D:76:B2:06:32:14:03:D3:1B:9E:E4:79:66:46:EC:E6:D4:3A:6A:ED"
+      ]
+    }
+  }
+]

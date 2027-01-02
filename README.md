@@ -51,8 +51,8 @@ Ces adresses sont déclarées dans App Store Connect, Play Console ou AdMob :
   (et leurs versions anglaises) : à déclarer dans les stores et AdMob.
 - `/busted/confidentialite/`, `/busted/support/` (et `/en/busted/privacy/`, `/en/busted/support/`) :
   ouvertes depuis les réglages de Grillé !, à déclarer dans les stores.
-- `/busted/rejoindre/`, `/en/busted/join/` et `/.well-known/apple-app-site-association` : le QR code
-  des parties en ligne de Grillé ! y mène, et le fichier permet à l'iPhone d'ouvrir l'app directement.
+- `/busted/rejoindre/`, `/en/busted/join/`, `/.well-known/apple-app-site-association` (iPhone) et `/.well-known/assetlinks.json` (Android) : le QR code
+  des parties en ligne de Grillé ! y mène, et ces deux fichiers permettent au téléphone d'ouvrir l'app directement.
 - `/hooparo-site/`, `/hooparo-site/support.html`, `/hooparo-site/privacy.html` : anciennes adresses
   de Hooparo, elles redirigent vers `/hooparo/…` (`#en` mène à la version anglaise).
 - `/apps.json` et `/apps/{app}.json` : la liste « Nos autres apps » lue par les apps.
